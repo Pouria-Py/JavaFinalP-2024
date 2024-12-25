@@ -16,36 +16,37 @@ public class MasterMind {
 
     //////////////////////////////////////////////// MAIN METHOD ///////////////////////////////////////////////////
     public static void main(String[] args) {
-    	
-    	String tutorialMessage = 
-                "<html>" +
-                "<h2 style='color: #4CAF50;'>What is Mastermind?</h2>" +
-                "<p style='font-size: 16px;'>Mastermind is a classic puzzle game where your goal is to guess a secret sequence of colors.</p>" +
-                "<p style='font-size: 16px;'>The secret sequence consists of 4 colors, and you will have 9 attempts to guess it correctly.</p>" +
-                
-                "<h3 style='color: #FF5722;'>How to Play:</h3>" +
-                "<p style='font-size: 14px;'>1. You will be given a board with 9 rows and 4 columns. Each row represents one guess.</p>" +
-                "<p style='font-size: 14px;'>2. The first 4 columns in each row are for your color guesses. The last column is for the 'Submit' button.</p>" +
-                "<p style='font-size: 14px;'>3. You can click on any of the 4 color slots in the row to choose a color. The color will change as you click.</p>" +
-                "<p style='font-size: 14px;'>4. Once you have selected the 4 colors for your guess, click the 'Submit' button to submit your guess.</p>" +
-                
-                "<h3 style='color: #FF5722;'>Feedback after submitting a guess:</h3>" +
-                "<p style='font-size: 14px;'>1. After each guess, you will receive feedback in two parts:</p>" +
-                "<ul style='font-size: 14px;'>" +
-                "<li>The first number tells you how many colors are in the correct position (right color, right spot).</li>" +
-                "<li>The second number tells you how many colors are correct, but in the wrong position (right color, wrong spot).</li>" +
-                "</ul>" +
-                
-                "<h3 style='color: #FF5722;'>For example:</h3>" +
-                "<p style='font-size: 14px;'>If your guess is: <span style='color: red;'>Red</span>, <span style='color: green;'>Green</span>, <span style='color: blue;'>Blue</span>, <span style='color: #a8a427;'>Yellow</span>, and the secret code is: <span style='color: red;'>Red</span>, <span style='color: blue;'>Blue</span>, <span style='color: green;'>Green</span>, <span style='color: #a8a427;'>Yellow</span>,</p>" +
-                "<p style='font-size: 14px;'>you may receive feedback like: '2 correct in place, 2 correct color but wrong position'.</p>" +
-                
-                "<h3 style='color: #4CAF50;'>Good luck!</h3>" +
-                "<p style='font-size: 14px;'>Use the feedback to improve your guesses!<br>Press OK to start the game.</p>" +
-                "</html>";
-            
-            // Show the combined tutorial message in one JOptionPane dialog box with HTML formatting
-            JOptionPane.showMessageDialog(null, tutorialMessage, "Mastermind Game - Tutorial", JOptionPane.INFORMATION_MESSAGE);
+        String tutorialMessage = 
+        "<html>" +
+        "<h2 style='color: #4CAF50;'>What is Mastermind?</h2>" +
+        "<p style='font-size: 16px;'>Mastermind is a classic puzzle game where your goal is to guess a secret sequence of colors.</p>" +
+        "<p style='font-size: 16px;'>The secret sequence consists of 4 colors, and you will have 9 attempts to guess it correctly.</p>" +
+        
+        "<h3 style='color: #FF5722;'>How to Play:</h3>" +
+        "<p style='font-size: 14px;'>1. You will be given a board with 9 rows and 4 columns. Each row represents one guess.</p>" +
+        "<p style='font-size: 14px;'>2. The first 4 columns in each row are for your color guesses. The last column is for the 'Submit' button.</p>" +
+        "<p style='font-size: 14px;'>3. You can click on any of the 4 color slots in the row to choose a color. The color will change as you click.</p>" +
+        "<p style='font-size: 14px;'>4. Once you have selected the 4 colors for your guess, click the 'Submit' button to submit your guess.</p>" +
+        
+        "<h3 style='color: #FF5722;'>Feedback after submitting a guess:</h3>" +
+        "<p style='font-size: 14px;'>1. After each guess, you will receive feedback in two parts:</p>" +
+        "<ul style='font-size: 14px;'>" +
+        "<li>The first number tells you how many colors are in the correct position (right color, right spot).</li>" +
+        "<li>The second number tells you how many colors are correct, but in the wrong position (right color, wrong spot).</li>" +
+        "</ul>" +
+        
+        "<h3 style='color: #FF5722;'>For example:</h3>" +
+        "<p style='font-size: 14px;'>If your guess is: <span style='color: red;'>Red</span>, <span style='color: green;'>Green</span>, <span style='color: blue;'>Blue</span>, <span style='color: #a8a427;'>Yellow</span>, and the secret code is: <span style='color: red;'>Red</span>, <span style='color: blue;'>Blue</span>, <span style='color: green;'>Green</span>, <span style='color: #a8a427;'>Yellow</span>,</p>" +
+        "<p style='font-size: 14px;'>you may receive feedback like: '2 correct in place, 2 correct color but wrong position'.</p>" +
+        
+        "<h3 style='color: #4CAF50;'>Good luck!</h3>" +
+        "<p style='font-size: 14px;'>Use the feedback to improve your guesses!<br>Press OK to start the game.</p>" +
+        "</html>";
+    
+    // Show the combined tutorial message in one JOptionPane dialog box with HTML formatting
+    JOptionPane.showMessageDialog(null, tutorialMessage, "Mastermind Game - Tutorial", JOptionPane.INFORMATION_MESSAGE);
+    
+        
         randomColor();
 
         for(int i = 0 ; i<grid.length;i++){		//place black peg for submit buttons (temporary)
@@ -230,3 +231,4 @@ public class MasterMind {
         JOptionPane.showMessageDialog(null, tableMessage, "Feedback Table", JOptionPane.INFORMATION_MESSAGE);
     }
 }
+
